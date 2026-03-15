@@ -1,0 +1,24 @@
+project_name: my-app
+deploy_type: full_stack
+
+static:
+  source_dir: ./frontend/dist
+  platform: github_pages
+  repo: null
+  branch: gh-pages
+
+backend:
+  framework: flask
+  port: 5000
+  include_db: true
+
+database:
+  engine: sqlite
+  path: ./data/app.db
+  migrations_dir: null
+
+domain:
+  name: myapp.example.com
+  ssl: true
+  github_user: myuser
+  netlify_site: my-site
